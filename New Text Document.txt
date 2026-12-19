@@ -1,0 +1,18 @@
+// Commands to be executed:
+// npm install playwright --save-dev
+
+// npm install @playwright/test --save-dev
+
+// npm install typescript --save-dev
+
+// npx tsc --init
+
+====================================
+
+
+npx playwright test --headed
+npx playwright test --ui
+
+
+
+
